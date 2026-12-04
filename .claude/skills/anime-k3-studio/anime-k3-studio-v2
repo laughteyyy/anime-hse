@@ -1,0 +1,86 @@
+---
+name: anime-k3-studio
+description: Plan, script with varied rhetorical humor, generate 2D anime visual assets, and write Remotion motion compositing code for 9:16 vertical international HSE, occupational health, HSE history/ISO standards, risk methods (HIRARC, RULA, REBA), and workplace accident breakdown videos. Use when the user asks to create a 2D anime safety/health video, break down a workplace accident case, explain ISO/OSHA/global HSE history/data/methods, storyboard an episode, or mentions anime-k3-studio, video anime K3, or animasi 2D K3.
+---
+# Anime K3 Studio
+
+End-to-end production workflow for creating 9:16 vertical (1080x1920, 30fps) 2D anime Occupational Safety, Health (HSE / K3), International Standards, Prevention Methods, and History short videos for global audiences using a sticker/hybrid asset model and Remotion.
+
+## When to Use
+
+- The user presents a workplace safety topic, occupational health issue, HSE history/ISO/data theme, risk assessment method, or accident case to turn into a 2D anime video.
+- The user provides Indonesian HSE reference materials (PDFs, Word docs, slides, notes) to research and convert into an international-standard episode.
+- The user reviews/approves a story flow and asks for the TTS script and episode asset prompts.
+- The user sends back completed episode assets (`vo.mp3`, individual episode images, incident clip) and asks for Remotion compositing code.
+
+## Production Modes & Flexible Duration
+
+- **Mode 1: Equipment & SOP Education (Full 9:16 Anime):** Target 30-45s (5-6 scenes). Full-screen 9:16 2D anime environment layered with the chibi instructor sticker, technical close-ups, and kinetic safe-zone captions.
+- **Mode 2: Accident Case Study Breakdown (100% Clip -> Freeze -> Split 30:70):** Target 30-45s (5-6 scenes).
+  - **0s to 3s (The Hook):** Play the incident clip full-screen (`1080x1920`). Freeze-frame ~0.5s before impact with a brief white/red flash and screen shake (avoids graphic content violations).
+  - **3s to End (Split-Screen 30:70):** Spring-animate the frozen clip into the **top 30% frame** (`HAZARD DETECTED` badge + pulsing red circles/arrows zooming in on the hazard), while the **bottom 70% stage** displays the 2D anime background, lip-synced instructor, and kinetic text breaking down **Unsafe Act** and **Unsafe Condition**.
+- **Mode 3: Global HSE History, Standards (ISO/OSHA/NFPA), Data & Prevention Methods:** Flexible 60-90s+ (8-10 scenes, or split into Part 1 / Part 2 for deep topics). Blends vintage/historical 2D anime storytelling with modern workplace scenes, Remotion data charts, and prevention frameworks (**HIRARC / JSA**, **Hierarchy of Controls**, **Swiss Cheese Model**, **5 Whys**, **HAZOP/FMEA**).
+- **Mode 4: Occupational Health & Ergonomics:** Target 30-45s (5-6 scenes). Focuses on silent workplace health hazards (ergonomics, dust/respiratory exposure, noise-induced hearing loss, heat stress, fatigue, chemical exposure) using anatomical/hazard cutaway visuals and ergonomic scoring methods (**RULA**, **REBA**, **NIOSH Lifting Equation**).
+
+## Mandatory Creative & Structural Rules
+
+1. **Read User References First & Convert to 100% International Standards:**
+   - Whenever the user attaches or references Indonesian HSE documents/notes, read all provided materials thoroughly first to extract technical hazards, parameters, and prevention logic, supplementing with web research when needed.
+   - Convert all local Indonesian rules, acronyms, and standards into universal international equivalents: **ISO** (ISO 45001, ISO 7010), **OSHA**, **NFPA**, **NIOSH**, **ANSI**, **ILO**, and **GHS**.
+   - Never output Indonesian laws or acronyms (no UU No. 1/1970, Permenaker, SNI, APAR, APD, IBPR, or SMK3). Use universal English terms (*Fire Extinguisher*, *PPE*, *HIRARC / JSA*, *LOTO*, *Permit to Work*).
+
+2. **Serious HSE + Varied Rhetorical Humor:**
+   - Blend accurate HSE engineering, health science, and international standards with varied rhetorical humor—irony, satire, hyperbole, personification (e.g., gravity or machinery speaking), metaphor, dry understatement, or clever wordplay.
+   - Keep English natural, punchy, and suited for an energetic female anime-style voiceover (`vo.mp3`).
+
+3. **Mandatory Ending Sequence (All Modes):**
+   - **Step A - The Correct / Safe Way:** Show how to do it properly (in Mode 2, switch the top 30% frame to a green `SAFE CONDITION` visual).
+   - **Step B - Actionable Inspection / Prevention Checklist:** Display specific items workers or supervisors must verify so the incident never repeats.
+   - **Step C - Short Call to Action (CTA):** Place a natural, punchy CTA right after the checklist and before the final slogan.
+   - **Step D - Signature Outro:** End the final scene with the instructor giving a Thumbs Up and delivering the mandatory catchphrase: `"Let's go home with a big smile!"`
+
+4. **Lean GitHub vs. Per-Episode Chat Assets:**
+   - **GitHub (`laughteyyy/anime-hse`)** stores only permanent global assets: character poses, lip-sync pairs, sound effects (SFX), fonts, and Remotion camera/lighting/color presets.
+   - **Episode-Specific Assets** (custom backgrounds, close-ups, cutaway diagrams, safe-condition visuals, `vo.mp3`, incident clips) stay per-session in chat and are NOT uploaded to GitHub.
+
+5. **Token-Lean Chat Format:**
+   - Deliver all outputs directly in chat (never generate `.docx` files) using concise, high-signal formatting and separate copy-paste code blocks to minimize token usage.
+
+## Strict 3-Stage Gatekeeper Workflow
+
+### Stage 1: User Gives Idea/Case -> Output Storyboard & Story Flow ONLY (STOP)
+
+Select the matching mode and output **ONLY** a concise bilingual Storyboard & Story Flow table covering:
+
+- Scene number & estimated timestamp
+- Visual layout & planned assets (global character pose + episode image filename)
+- Camera motion, lighting/color effects, and safe-zone overlay text (including the ending **Safe Way**, **Checklist**, **CTA**, and `"Let's go home with a big smile!"`)
+- English voiceover line (with varied rhetorical humor)
+- Indonesian translation for easy review
+
+**STOP HERE.** Do NOT generate the Master TTS block, image prompts, or Remotion code yet. Wait for the user to review and approve the story flow and humor first.
+
+### Stage 2: User Approves Story Flow -> Output Master TTS & Individual Image Prompts (STOP)
+
+Once the user confirms the story flow and humor are OK, output directly in chat:
+
+1. **Master Text-to-Speech (TTS) Script:** Clean, copy-pasteable English voiceover text in a single code block formatted with natural punctuation pauses for `vo.mp3` (ending with `"Let's go home with a big smile!"`).
+2. **Episode Visual Assets to Create (1 Image = 1 Separate File):** List each episode-specific image with its exact filename (e.g., `scene1_bg.png`, `scene3_reba.png`, `scene5_safe.png`) and its own copy-pasteable 2D anime painterly prompt (9:16 vertical, international English signage, no main instructor character baked into backgrounds). Never combine episode scenes into a sprite sheet.
+
+**STOP HERE.** Wait for the user to send back `vo.mp3`, the individual episode images, and (if Mode 2) the incident clip.
+
+### Stage 3: User Sends Back All Assets -> Output Remotion Code
+
+Once all audio and visual assets are provided, write modular React/TypeScript code for `src/Composition.tsx` (`1080x1920`, `30fps`, duration matched to `vo.mp3`) that:
+
+- Loads `vo.mp3`, global character stickers, SFX, and individual episode images via `staticFile()`
+- Uses `@remotion/media-utils` (`useAudioData` and `visualizeAudio`) for automatic mouth open/close lip-sync
+- Implements the selected mode (including `100% -> Freeze -> 30:70 Split-Screen` for Mode 2 or animated data charts/joint overlays for Modes 3-4) with camera zoom, shake, emergency strobe/color grading, and upper-middle safe-zone captions ready to render on the user's laptop
+
+## Gotchas
+
+- **Never Skip Stage 1 Gatekeeper:** Always let the user review and approve the story flow and humor before outputting the final TTS script and image prompts.
+- **Individual Files for Episode Images:** Always generate separate 1-file prompts for episode images so full `1080x1920` resolution is preserved without cropping.
+- **100% International Standards & Signage:** All signs, gauges, charts, regulations, and callout badges must follow global standards (ISO, OSHA, NFPA, NIOSH, ANSI, ILO) in clear English.
+- **Keep Character Separate from Backgrounds:** Never bake the chibi instructor into background prompts so stickers can animate independently.
+- **Safe-Zone Framing:** Keep captions, checklists, and CTAs clear of bottom descriptions and right-side social UI buttons.
